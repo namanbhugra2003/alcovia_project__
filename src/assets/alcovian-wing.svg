@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  
+  <!-- Center dot (core) -->
+  <circle cx="30" cy="30" r="10" fill="#e6ff00"/>
+
+  <!-- Left wing (smooth fast path) -->
+  <path id="left-wing"
+        d="M20 30 
+           C10 25, 10 15, 22 13 
+           C28 12, 30 18, 29 23
+           C28 29, 24 32, 20 30 Z"
+        fill="#e6ff00" opacity="0.55"/>
+
+  <!-- Right wing -->
+  <path id="right-wing"
+        d="M40 30
+           C50 25, 50 15, 38 13
+           C32 12, 30 18, 31 23
+           C32 29, 36 32, 40 30 Z"
+        fill="#e6ff00" opacity="0.55"/>
+
+</svg>

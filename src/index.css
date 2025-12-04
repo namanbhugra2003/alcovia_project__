@@ -1,0 +1,34 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Prevent horizontal scrolling */
+html, body {
+  overflow-x: hidden !important;
+  width: 100%;
+  max-width: 100%;
+  min-height: 100%;
+}
+
+/* REMOVE Vite’s broken styles */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0b0b;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  cursor: none; /* since you use custom cursor */
+}
+
+/* Remove all old Vite template styles */
+a {
+  text-decoration: none;
+}
+
+/* Remove Vite’s unwanted container centering */
+#root {
+  width: 100%;
+  height: 100%;
+}
